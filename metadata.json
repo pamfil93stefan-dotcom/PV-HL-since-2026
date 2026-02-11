@@ -1,0 +1,7 @@
+{
+  "name": "PROCES VERBAL - HIGHLIGHT",
+  "description": "O aplicație profesională pentru generarea de procese verbale de predare-primire între entități, cu semnătură electronică, fotografii și export PDF.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

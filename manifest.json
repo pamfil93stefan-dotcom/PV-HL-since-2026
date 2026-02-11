@@ -1,0 +1,18 @@
+
+{
+  "name": "ProcesVerbal Pro",
+  "short_name": "PV Pro",
+  "description": "Generare procese verbale profesionale cu semnătură electronică.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/281/281760.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
